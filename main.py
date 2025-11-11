@@ -8,9 +8,9 @@ API_ENDPOINT = "/posts"
 RECORD_LIMIT = 100 # El límite requerido
 
 # BigQuery (¡CAMBIA ESTOS VALORES!)
-BQ_PROJECT_ID = "tu-proyecto-de-gcp-id" 
-BQ_DATASET = "etl_dataset"
-BQ_TABLE = "api_posts_data"
+BQ_PROJECT_ID = "p1422-477909" 
+BQ_DATASET = "esquema_pruebas"
+BQ_TABLE = "tabla_ejemplo"
 # ---------------------
 
 

@@ -1,4 +1,5 @@
 import requests
+import json
 
 class APIDownloader:
     """
@@ -39,6 +40,7 @@ class APIDownloader:
             data_to_upload = data[:limit]
 
             print(f"Descarga exitosa. Se obtuvieron {len(data_to_upload)} registros.")
+            print(data_to_upload)
             return data_to_upload
 
         except requests.exceptions.HTTPError as err:
